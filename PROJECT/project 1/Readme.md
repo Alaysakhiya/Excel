@@ -6,7 +6,7 @@
 
 ![Excel](https://img.shields.io/badge/Microsoft%20Excel-365%20%7C%202021-217346?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-Formulas-1f6feb?style=for-the-badge)
-![Project](https://img.shields.io/badge/Project-PR.%201-f59e0b?style=for-the-badge)
+
 
 [Overview](#-overview) • [Structure](#-workbook-structure) • [Features](#-features) • [Rules](#-business-rules) • [Getting Started](#-getting-started)
 
@@ -101,13 +101,6 @@ Sales of 6,500 or less receive no discount.
 | Sales Data | `M10` | Product | `Monitor` |
 | Employee Data | `I5` | Employee ID | `3004` |
 
-## 📁 Repository Structure
-
-```
-.
-├── PROJECT_1.xlsx    # Excel workbook
-└── README.md         # Project documentation
-```
 
 ## 👤 Author
 
