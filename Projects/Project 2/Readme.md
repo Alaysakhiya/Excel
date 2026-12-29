@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A50021,100:7B1F6F&height=200&section=header&text=Sales%20%26%20Profit%20Dashboard&fontSize=42&fontColor=ffffff&fontAlignY=36" alt="Sales and Profit Dashboard" width="100%"/>
+
 
 ### 📊 End-to-end sales analysis in Microsoft Excel
 
