@@ -11,11 +11,19 @@
 
 **300,153 flights** &nbsp;•&nbsp; **6 metro cities** &nbsp;•&nbsp; **6 airlines**
 
-[Overview](#-overview) · [Insights](#-key-insights) · [Structure](#%EF%B8%8F-workbook-structure) · [Usage](#-how-to-use) · [Author](#-author)
+[Preview](#%EF%B8%8F-dashboard-preview) · [Overview](#-overview) · [Insights](#-key-insights) · [Structure](#%EF%B8%8F-workbook-structure) · [Author](#-author)
 
 </div>
 
 ---
+
+## 🖼️ Dashboard preview
+
+<div align="center">
+
+<img src="dashboard.png" width="100%" alt="Airline Analytics Dashboard with KPI cards, four charts and slicers for source city and airline">
+
+</div>
 
 ## 🎯 Overview
 
